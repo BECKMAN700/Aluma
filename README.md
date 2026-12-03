@@ -30,6 +30,10 @@ O acompanhamento sprint a sprint fica em [`docs/sprints.md`](docs/sprints.md).
 Decisões, riscos e pendências ficam em [`PROJECT-CONTEXT.md`](PROJECT-CONTEXT.md) — é a fonte da
 verdade do projeto. Antes de propor mudança de rumo, consulte lá.
 
+Slides da apresentação final (02/12/2026):
+
+- [Cópia em PDF no repositório](docs/slide/web/apresentacao.pdf)
+
 ## O que a V1 entrega
 
 | # | Funcionalidade |
