@@ -17,13 +17,21 @@ desenvolvido ao longo de um semestre em duas disciplinas:
 - **Desenvolvimento Webmobile** — implementação do aplicativo. A stack é definida pela ementa.
 - **Projeto de Sistemas** — modelagem e viabilidade, com participação na competição Sebrae Supernova.
 
+## Apresentação
+
+Slides da apresentação final de Desenvolvimento Webmobile (02/12/2026):
+[`docs/apresentacao/Aluma-02-12-DWM.pptx`](docs/apresentacao/Aluma-02-12-DWM.pptx)
+— no GitHub, clique em "Download raw file" para baixar.
+
 ## Status
 
-Sprint 1, em andamento. A stack está fechada, o repositório configurado (branch protegida,
-CODEOWNERS, fluxo de Pull Request) e o aplicativo Expo já roda: o template de demonstração foi
-removido, os tipos do domínio existem em `types/aluma.ts` e a tela de boas-vindas, o tema e os
-dados de exemplo estão em revisão. A integração com API e com IA ainda não começou — depende de
-uma pendência aberta descrita no `PROJECT-CONTEXT.md` §9.
+V1 funcionando, com contas fictícias: marca e controle da escola, trilha do professor com o
+PDF da aula, tutora que ensina com método, foto da questão com fórmulas desenhadas e painel
+de onde a turma trava. Quatro releases publicadas, com tag no GitHub; em todo pull request o
+GitHub Actions roda o lint do app e os testes do servidor.
+
+Próximos passos: validar com escolas de Palmas e adequar à LGPD e ao ECA Digital antes de
+qualquer uso com aluno real.
 
 O acompanhamento sprint a sprint fica em [`docs/sprints.md`](docs/sprints.md).
 
